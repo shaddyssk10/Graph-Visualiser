@@ -75,3 +75,5 @@ plt.title("Histogram")
 
 plt.tight_layout()
 plt.show()
+```
+Author-Shadman_Shaddy
